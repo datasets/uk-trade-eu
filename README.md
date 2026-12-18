@@ -1,4 +1,4 @@
-UK trade in goods with the EU and the rest of the world, every month since 1997. After inflation, UK goods exports to the EU in 2025 were 14% below 2019, while imports from the EU were back near their 2019 level. Exports and imports, in cash terms, after inflation and excluding precious metals, from the Office for National Statistics (ONS).
+After inflation, UK goods exports to the EU in 2025 were 14% below 2019, while imports from the EU were back near their 2019 level. UK trade in goods with the EU and the rest of the world, every month since 1997: exports and imports, in cash terms, after inflation and excluding precious metals, from the Office for National Statistics (ONS).
 
 Updated monthly from the ONS trade release (see Upkeep).
 

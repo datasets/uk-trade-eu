@@ -1,7 +1,7 @@
 {
   "name": "uk-trade-eu",
   "title": "UK trade with the EU",
-  "description": "UK trade in goods with the EU and the rest of the world, every month since 1997. After inflation, UK goods exports to the EU in 2025 were 14% below 2019, while imports from the EU were back near their 2019 level.",
+  "description": "After inflation, UK goods exports to the EU in 2025 were 14% below 2019, while imports from the EU were back near their 2019 level. UK trade in goods with the EU and the rest of the world, every month since 1997, from the Office for National Statistics.",
   "keywords": [
     "uk eu trade",
     "uk trade after brexit",
@@ -272,10 +272,7 @@
         ],
         "mark": {
           "type": "line",
-          "strokeWidth": 2,
-          "point": {
-            "size": 14
-          }
+          "strokeWidth": 2
         },
         "encoding": {
           "x": {
