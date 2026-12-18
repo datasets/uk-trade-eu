@@ -1,0 +1,322 @@
+{
+  "name": "uk-trade-eu",
+  "title": "UK trade with the EU",
+  "description": "UK trade in goods with the EU and the rest of the world, every month since 1997. After inflation, UK goods exports to the EU in 2025 were 14% below 2019, while imports from the EU were back near their 2019 level.",
+  "keywords": [
+    "uk eu trade",
+    "uk trade after brexit",
+    "uk exports to the eu",
+    "brexit trade data",
+    "uk trade in goods",
+    "ons trade statistics"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0. Source: Office for National Statistics licensed under the Open Government Licence v3.0.",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Office for National Statistics, UK trade time series (dataset MRET): trade in goods with EU and non-EU countries",
+      "path": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/datasets/tradeingoodsmretsallbopeu2013timeseriesspreadsheet"
+    },
+    {
+      "title": "ONS time series L87S (EU exports, current prices); the other eleven series follow the same URL pattern",
+      "path": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/l87s/mret"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 75,
+    "gate": {
+      "resources": {
+        "uk-trade-eu-monthly": {
+          "minRows": 350,
+          "key": "month",
+          "dateField": "month"
+        },
+        "uk-trade-eu-annual": {
+          "minRows": 29,
+          "key": "year",
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/uk-trade-eu-monthly.csv",
+      "name": "uk-trade-eu-monthly",
+      "title": "UK trade in goods with EU and non-EU countries, monthly (£ million)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "date",
+            "description": "First day of the month."
+          },
+          {
+            "name": "eu_exports",
+            "type": "integer",
+            "description": "UK goods exports to the EU, current prices, seasonally adjusted, balance of payments basis (ONS series L87S).",
+            "unit": "£ million"
+          },
+          {
+            "name": "eu_imports",
+            "type": "integer",
+            "description": "UK goods imports from the EU, current prices, seasonally adjusted, balance of payments basis (ONS series L87U).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_exports",
+            "type": "integer",
+            "description": "UK goods exports to non-EU countries, current prices, seasonally adjusted, balance of payments basis (ONS series L87M).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_imports",
+            "type": "integer",
+            "description": "UK goods imports from non-EU countries, current prices, seasonally adjusted, balance of payments basis (ONS series L87O).",
+            "unit": "£ million"
+          },
+          {
+            "name": "eu_exports_real",
+            "type": "integer",
+            "description": "UK goods exports to the EU after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGCN).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "eu_imports_real",
+            "type": "integer",
+            "description": "UK goods imports from the EU after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGDF).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "non_eu_exports_real",
+            "type": "integer",
+            "description": "UK goods exports to non-EU countries after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGEB).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "non_eu_imports_real",
+            "type": "integer",
+            "description": "UK goods imports from non-EU countries after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGEU).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "eu_exports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods exports to the EU excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL4).",
+            "unit": "£ million"
+          },
+          {
+            "name": "eu_imports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods imports from the EU excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL5).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_exports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods exports to non-EU countries excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL7).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_imports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods imports from non-EU countries excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL8).",
+            "unit": "£ million"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/uk-trade-eu-annual.csv",
+      "name": "uk-trade-eu-annual",
+      "title": "UK trade in goods with EU and non-EU countries, by year (£ million)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year (ONS's annual figure)."
+          },
+          {
+            "name": "eu_exports",
+            "type": "integer",
+            "description": "UK goods exports to the EU, current prices, seasonally adjusted, balance of payments basis (ONS series L87S).",
+            "unit": "£ million"
+          },
+          {
+            "name": "eu_imports",
+            "type": "integer",
+            "description": "UK goods imports from the EU, current prices, seasonally adjusted, balance of payments basis (ONS series L87U).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_exports",
+            "type": "integer",
+            "description": "UK goods exports to non-EU countries, current prices, seasonally adjusted, balance of payments basis (ONS series L87M).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_imports",
+            "type": "integer",
+            "description": "UK goods imports from non-EU countries, current prices, seasonally adjusted, balance of payments basis (ONS series L87O).",
+            "unit": "£ million"
+          },
+          {
+            "name": "eu_exports_real",
+            "type": "integer",
+            "description": "UK goods exports to the EU after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGCN).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "eu_imports_real",
+            "type": "integer",
+            "description": "UK goods imports from the EU after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGDF).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "non_eu_exports_real",
+            "type": "integer",
+            "description": "UK goods exports to non-EU countries after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGEB).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "non_eu_imports_real",
+            "type": "integer",
+            "description": "UK goods imports from non-EU countries after inflation: chained volume measure at 2024 prices, seasonally adjusted (ONS series LGEU).",
+            "unit": "£ million, 2024 prices"
+          },
+          {
+            "name": "eu_exports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods exports to the EU excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL4).",
+            "unit": "£ million"
+          },
+          {
+            "name": "eu_imports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods imports from the EU excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL5).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_exports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods exports to non-EU countries excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL7).",
+            "unit": "£ million"
+          },
+          {
+            "name": "non_eu_imports_ex_precious_metals",
+            "type": "integer",
+            "description": "UK goods imports from non-EU countries excluding precious metals (including non-monetary gold), current prices, seasonally adjusted (ONS series FSL8).",
+            "unit": "£ million"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "real-trade-eu",
+      "title": "After inflation, UK goods exports to the EU are 14% below 2019, while imports from the EU have recovered",
+      "description": "UK trade in goods with the EU each year, £ billion at 2024 prices (after inflation). In 2025 exports to the EU were £183 billion, against £212 billion in 2019; imports from the EU were £318 billion, against £321 billion.",
+      "resources": [
+        "uk-trade-eu-annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "fold": [
+              "eu_exports_real",
+              "eu_imports_real"
+            ],
+            "as": [
+              "flow",
+              "value"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.value) / 1000",
+            "as": "bn"
+          },
+          {
+            "calculate": "datum.flow === 'eu_exports_real' ? 'Exports to the EU' : 'Imports from the EU'",
+            "as": "Trade"
+          },
+          {
+            "calculate": "datetime(toNumber(datum.year), 6, 1)",
+            "as": "date"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2,
+          "point": {
+            "size": 14
+          }
+        },
+        "encoding": {
+          "x": {
+            "field": "date",
+            "type": "temporal",
+            "title": null,
+            "axis": {
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "bn",
+            "type": "quantitative",
+            "title": "£ billion, 2024 prices"
+          },
+          "color": {
+            "field": "Trade",
+            "type": "nominal",
+            "scale": {
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "Trade"
+            },
+            {
+              "field": "bn",
+              "title": "£ billion (2024 prices)",
+              "format": ".0f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "retrieved": "2026-12-19",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "l87s.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/l87s/mret",
+      "bytes": 9508,
+      "sha256": "693b009443b05b1fc04859c66911d08f4f5fd859c84b6b1fb1b8f3e5d6a3b8cf"
+    },
+    {
+      "name": "l87u.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/l87u/mret",
+      "bytes": 9567,
+      "sha256": "af3c8f8cdeb994659f1c551a72c7211a6b0acccdfbac21f1fde786bcf1e0f7da"
+    },
+    {
+      "name": "l87m.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/l87m/mret",
+      "bytes": 9443,
+      "sha256": "5c9d980c352df735d3a56d887bdeb080622ba80b11a48b8ed38935ffc2733e4c"
+    },
+    {
+      "name": "l87o.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/l87o/mret",
+      "bytes": 9512,
+      "sha256": "e98b82c630ffeeb46395e0cb9a007be3ed0939902a252c6a5cbb9a94c6c111fd"
+    },
+    {
+      "name": "lgcn.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/lgcn/mret",
+      "bytes": 9607,
+      "sha256": "e72f30e0640de3abf04762685b7334e4febb40a504f30570f89e04796666e6b0"
+    },
+    {
+      "name": "lgdf.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/lgdf/mret",
+      "bytes": 9608,
+      "sha256": "d3d9a914d3acbc208d1ffbeb0c3ae5bc5403faed6707a986b8072c14fc3bb037"
+    },
+    {
+      "name": "lgeb.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/lgeb/mret",
+      "bytes": 9571,
+      "sha256": "2f23b8e3cea4f614da6e49f53ab35978aa1fe7911c9b2ea7701994a0285ee30f"
+    },
+    {
+      "name": "lgeu.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/lgeu/mret",
+      "bytes": 9609,
+      "sha256": "d026e0397323f09ee6c52709d6f56fdf6ade334d87e3b208e4b576efc0c71a35"
+    },
+    {
+      "name": "fsl4.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/fsl4/mret",
+      "bytes": 9550,
+      "sha256": "efe7f0c77f8c49fbe032fcdb96e0631464cf156d13bddb019e595ea3f86b05fa"
+    },
+    {
+      "name": "fsl5.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/fsl5/mret",
+      "bytes": 9610,
+      "sha256": "c517eeeebdf525e1c4c4bdf205802f4a4f582458a84dcc5b86620730061e3dda"
+    },
+    {
+      "name": "fsl7.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/fsl7/mret",
+      "bytes": 9493,
+      "sha256": "4bc60a31aa02f273a5e19583916d67727de9424a01296ecb7c7e9878380b6237"
+    },
+    {
+      "name": "fsl8.csv",
+      "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/nationalaccounts/balanceofpayments/timeseries/fsl8/mret",
+      "bytes": 9561,
+      "sha256": "fbb84419f7b0640c6de1040e0208ffb2715b1e60f09b380edc364b7965adc3d5"
+    }
+  ]
+}
