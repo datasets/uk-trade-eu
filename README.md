@@ -28,7 +28,7 @@ Values are copied unchanged from the ONS series (CDIDs L87S, L87U, L87M, L87O; L
 ## Caveats
 
 - **Goods only.** Services, where UK exports to the EU are large, are not included.
-- **Recording changed in 2021.** After the UK left the EU's single market on 1 January 2021, ONS changed how imports from the EU are collected (from a survey to customs declarations), and exports to the EU from 2022, which makes the break harder to read precisely. ONS also notes that exports may be routed through EU countries to elsewhere, and the other way round.
+- **There is a break in January 2021.** After the UK left the EU's single market, the tax office (HMRC) stopped surveying traders and began counting customs declarations: from January 2021 for exports to the EU, and from January 2022 for imports from the EU. ONS adjusted its import figures for 2021 and 2022, but [says a break remains](https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/impactoftradeingoodsdatacollectionchangesonuktradestatistics/summaryofadjustmentstouktradestatistics) in both series from January 2021. Treat comparisons with 2019 with care.
 - **2005-2006 spike.** EU trade figures for these years are inflated by VAT carousel (missing trader) fraud, which ONS includes in its figures.
 - **Revisions.** ONS revises recent months in later releases.
 

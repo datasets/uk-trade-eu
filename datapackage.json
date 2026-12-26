@@ -238,7 +238,7 @@
     {
       "name": "real-trade-eu",
       "title": "After inflation, UK goods exports to the EU are 14% below 2019, while imports from the EU have recovered",
-      "description": "UK trade in goods with the EU each year, £ billion at 2024 prices (after inflation). In 2025 exports to the EU were £183 billion, against £212 billion in 2019; imports from the EU were £318 billion, against £321 billion.",
+      "description": "UK trade in goods with the EU each year, £ billion at 2024 prices (after inflation). In 2025 exports to the EU were £183 billion, against £212 billion in 2019; imports from the EU were £318 billion, against £321 billion. The way trade with the EU is counted changed in January 2021, so compare earlier years with care.",
       "resources": [
         "uk-trade-eu-annual"
       ],
