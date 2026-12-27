@@ -6,7 +6,7 @@ Updated monthly from the ONS trade release (see Upkeep).
 
 - **Exports to the EU have not recovered.** After inflation, UK goods exports to the EU were £183 billion in 2025 (at 2024 prices), 14% below the £212 billion of 2019. Apart from 2024, they were last this low in 2009.
 - **Imports from the EU have.** UK goods imports from the EU were £318 billion in 2025 after inflation, 1% below 2019.
-- **It is not only the EU.** Exports to the rest of the world also fell after inflation, by 11% from 2019 to 2025, while imports from outside the EU rose 8%.
+- **It is not only the EU.** Exports to the rest of the world also fell after inflation, by 11% from 2019 to 2025, while imports from outside the EU rose 8%. Part of the fall in exports is gold: precious metals made up £16 billion of those exports in 2019 and £3 billion in 2025, in cash terms.
 - **The trade gap with the EU has widened**, from £95 billion in 2019 to £139 billion in 2025 in cash terms.
 
 ## Data
